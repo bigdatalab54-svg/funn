@@ -1,0 +1,292 @@
+/* SmartCampus AI - Modern Custom Styling */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+/* CSS Variables */
+:root {
+    --bg-main: #f8fafc;
+    --bg-card: #ffffff;
+    --bg-sidebar: #0f172a;
+    --text-main: #0f172a;
+    --text-muted: #64748b;
+    --text-light: #f8fafc;
+    --primary: #4f46e5;
+    --primary-hover: #4338ca;
+    --secondary: #06b6d4;
+    --accent: #8b5cf6;
+    --success: #10b981;
+    --warning: #f59e0b;
+    --danger: #ef4444;
+    --border-color: #e2e8f0;
+    --card-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01);
+    --glass-bg: rgba(255, 255, 255, 0.85);
+    --glass-border: rgba(255, 255, 255, 0.3);
+}
+
+[data-theme="dark"] {
+    --bg-main: #0b0f19;
+    --bg-card: #1e293b;
+    --bg-sidebar: #090d16;
+    --text-main: #f1f5f9;
+    --text-muted: #94a3b8;
+    --text-light: #f8fafc;
+    --primary: #6366f1;
+    --primary-hover: #4f46e5;
+    --secondary: #22d3ee;
+    --accent: #a78bfa;
+    --success: #34d399;
+    --warning: #fbbf24;
+    --danger: #f87171;
+    --border-color: #334155;
+    --card-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3), 0 8px 10px -6px rgba(0, 0, 0, 0.2);
+    --glass-bg: rgba(30, 41, 59, 0.85);
+    --glass-border: rgba(255, 255, 255, 0.05);
+}
+
+/* Base Body Styles */
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    margin: 0;
+    padding: 0;
+}
+
+/* Streamlit Container Customizations */
+.stApp {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+}
+
+/* Hide Streamlit Default Sidebar Multi-Page Nav */
+[data-testid="stSidebarNav"], nav[data-testid="stSidebarNav"] {
+    display: none !important;
+}
+
+/* Hide Streamlit Header & Footer elements if desired */
+header[data-testid="stHeader"] {
+    background: transparent !important;
+}
+
+/* Gradient Hero Banner */
+.hero-banner {
+    background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 50%, #2563eb 100%);
+    border-radius: 16px;
+    padding: 35px 30px;
+    color: #ffffff;
+    box-shadow: 0 15px 30px rgba(79, 70, 229, 0.25);
+    margin-bottom: 25px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.hero-banner:hover {
+    transform: translateY(-2px);
+}
+
+.hero-banner h1 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin: 0 0 10px 0;
+    color: #ffffff !important;
+    letter-spacing: -0.5px;
+}
+
+.hero-banner p {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.9);
+    margin: 0;
+    max-width: 700px;
+}
+
+/* Card Component */
+.custom-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: var(--card-shadow);
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.custom-card:hover {
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.08), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    border-color: var(--primary);
+    transform: translateY(-3px);
+}
+
+/* Metric Stats Card */
+.stat-card {
+    background: var(--bg-card);
+    border-radius: 16px;
+    border: 1px solid var(--border-color);
+    padding: 20px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--primary);
+}
+
+.stat-icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+}
+
+.stat-icon.primary { background: rgba(79, 70, 229, 0.12); color: var(--primary); }
+.stat-icon.success { background: rgba(16, 185, 129, 0.12); color: var(--success); }
+.stat-icon.warning { background: rgba(245, 158, 11, 0.12); color: var(--warning); }
+.stat-icon.accent { background: rgba(139, 92, 246, 0.12); color: var(--accent); }
+
+.stat-val {
+    font-size: 2.1rem;
+    font-weight: 800;
+    color: var(--text-main);
+    line-height: 1.1;
+    margin-top: 4px;
+}
+
+.stat-title {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+/* Category Badges & Pills */
+.badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-academic { background: #dbeafe; color: #1e40af; }
+.badge-exam { background: #fee2e2; color: #991b1b; }
+.badge-holiday { background: #fef3c7; color: #92400e; }
+.badge-events { background: #e0e7ff; color: #3730a3; }
+.badge-important { background: #fce7f3; color: #9d174d; }
+
+.badge-upcoming { background: #dcfce7; color: #166534; }
+.badge-closed { background: #f3f4f6; color: #4b5563; }
+.badge-completed { background: #e0f2fe; color: #075985; }
+
+/* Section Title Styling */
+.section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.section-title {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--text-main);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* AI Chat Widget UI */
+.chat-container {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 20px;
+    max-height: 550px;
+    display: flex;
+    flex-direction: column;
+}
+
+.user-bubble {
+    background: var(--primary);
+    color: #ffffff;
+    border-radius: 16px 16px 2px 16px;
+    padding: 12px 18px;
+    margin: 8px 0 8px auto;
+    max-width: 80%;
+    font-size: 0.95rem;
+}
+
+.ai-bubble {
+    background: rgba(79, 70, 229, 0.08);
+    color: var(--text-main);
+    border: 1px solid rgba(79, 70, 229, 0.15);
+    border-radius: 16px 16px 16px 2px;
+    padding: 14px 20px;
+    margin: 8px auto 8px 0;
+    max-width: 85%;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: var(--text-muted);
+    border-radius: 10px;
+    opacity: 0.5;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary);
+}
+
+/* Table Styling */
+.dataframe, table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    margin: 15px 0 !important;
+    font-size: 0.92rem !important;
+}
+
+table th {
+    background-color: rgba(79, 70, 229, 0.06) !important;
+    color: var(--text-main) !important;
+    font-weight: 700 !important;
+    text-align: left !important;
+    padding: 12px 16px !important;
+    border-bottom: 2px solid var(--border-color) !important;
+}
+
+table td {
+    padding: 12px 16px !important;
+    border-bottom: 1px solid var(--border-color) !important;
+    color: var(--text-main) !important;
+}
+
+/* Buttons */
+.stButton > button {
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    transition: all 0.2s ease !important;
+}
+
+/* Input Fields */
+.stTextInput > div > div > input,
+.stSelectbox > div > div > div {
+    border-radius: 10px !important;
+}

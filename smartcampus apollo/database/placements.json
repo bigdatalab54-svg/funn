@@ -1,0 +1,38 @@
+[
+    {
+        "id": "placement-001",
+        "company": "Google DeepMind",
+        "role": "AI Research Engineer",
+        "package": "$180,000 / yr",
+        "eligibility": "B.Tech / M.Tech Computer Science & AI (GPA >= 3.5 / 8.5 CGPA)",
+        "deadline": "2026-06-15",
+        "description": "Join DeepMind's Advanced Agentic Coding team working on frontier AI models and autonomous systems.",
+        "apply_link": "https://careers.google.com",
+        "status": "Upcoming",
+        "location": "Mountain View, CA / Remote"
+    },
+    {
+        "id": "placement-002",
+        "company": "Microsoft Azure",
+        "role": "Cloud Solutions Software Engineer",
+        "package": "$155,000 / yr",
+        "eligibility": "Computer Science, Electrical Eng, Data Science (3rd & 4th Year)",
+        "deadline": "2026-05-30",
+        "description": "Building scalable cloud computing architecture and microservices for Global Fortune 500 customers.",
+        "apply_link": "https://careers.microsoft.com",
+        "status": "Upcoming",
+        "location": "Redmond, WA"
+    },
+    {
+        "id": "placement-003",
+        "company": "NVIDIA",
+        "role": "CUDA & GPU Optimization Developer",
+        "package": "$165,000 / yr",
+        "eligibility": "B.Tech/M.Tech CS, ECE with strong C++ and Parallel Programming skills",
+        "deadline": "2026-05-01",
+        "description": "Accelerating LLM inference algorithms and next-generation Blackwell architecture software pipelines.",
+        "apply_link": "https://nvidia.wd5.myworkdayjobs.com",
+        "status": "Closed",
+        "location": "Santa Clara, CA"
+    }
+]

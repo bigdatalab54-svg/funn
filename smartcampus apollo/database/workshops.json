@@ -1,0 +1,41 @@
+[
+    {
+        "id": "ws-001",
+        "name": "Generative AI & LLM Fine-Tuning Workshop",
+        "trainer": "Dr. Aris Thorne (Ex-OpenAI Researcher)",
+        "venue": "Auditorium Hall B & Virtual Stream",
+        "date": "2026-05-25",
+        "time": "10:00 AM - 04:00 PM",
+        "total_seats": 150,
+        "enrolled": 118,
+        "description": "Hands-on masterclass on building RAG applications, parameter-efficient fine-tuning (LoRA), and model evaluation.",
+        "registration_link": "https://campus.edu/workshops/genai",
+        "status": "Upcoming"
+    },
+    {
+        "id": "ws-002",
+        "name": "Full Stack System Architecture & Microservices",
+        "trainer": "Prof. Marcus Vance",
+        "venue": "Lab 4, Science & Tech Building",
+        "date": "2026-06-02",
+        "time": "02:00 PM - 05:00 PM",
+        "total_seats": 80,
+        "enrolled": 45,
+        "description": "Designing high-concurrency systems, dockerization, CI/CD deployment on Render & Kubernetes.",
+        "registration_link": "https://campus.edu/workshops/system-design",
+        "status": "Upcoming"
+    },
+    {
+        "id": "ws-003",
+        "name": "Cybersecurity & Ethically Hacking Web APIs",
+        "trainer": "CyberSec Guild",
+        "venue": "Main Seminar Hall",
+        "date": "2026-04-18",
+        "time": "09:30 AM - 01:00 PM",
+        "total_seats": 200,
+        "enrolled": 200,
+        "description": "Understanding web security vulnerabilities, OWASP Top 10, penetration testing, and secure coding practices.",
+        "registration_link": "https://campus.edu/workshops/cybersec",
+        "status": "Completed"
+    }
+]

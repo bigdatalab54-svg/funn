@@ -1,0 +1,39 @@
+[
+    {
+        "id": "user-admin-001",
+        "student_id": "ADM001",
+        "full_name": "Dr. Sarah Jenkins",
+        "email": "admin@campus.edu",
+        "phone": "+19876543210",
+        "department": "Computer Science & AI",
+        "year": "Faculty",
+        "role": "Admin",
+        "password": "$2b$12$qfRd19Qn256rOmADLXNTEe0Xaz0.94IHDCt5wBcol9p5v/9BLB13u",
+        "created_at": "2026-01-01T08:00:00"
+    },
+    {
+        "id": "user-student-001",
+        "student_id": "STU202601",
+        "full_name": "Alex Mercer",
+        "email": "alex@campus.edu",
+        "phone": "+19876543211",
+        "department": "Computer Science & AI",
+        "year": "3rd Year",
+        "role": "Student",
+        "password": "$2b$12$ndX2ylJYsLhQyBc9C0MZBepsnmStJr5ybqyFdXC4TTA.2.Fzz6p.a",
+        "created_at": "2026-01-15T09:30:00"
+    },
+    {
+        "student_id": "434",
+        "full_name": "3d",
+        "email": "bigdatalab69@gmail.com",
+        "phone": "2345643234",
+        "department": "Computer Science & AI",
+        "year": "3rd Year",
+        "role": "Student",
+        "password": "$2b$12$Aw2mnjb8W3HRCat7WCoeZ.FtqGbX9Dr3hG.4H8sCzw/BWM/i0/KXe",
+        "id": "5c6f8562-3565-4a8e-89b5-f20f6723a15f",
+        "created_at": "2026-08-03T12:33:09.390312",
+        "updated_at": "2026-08-03T12:33:09.390312"
+    }
+]
